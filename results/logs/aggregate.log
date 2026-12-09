@@ -1,0 +1,37 @@
+seeds [np.int64(1), np.int64(2), np.int64(3), np.int64(42)]
+  model       acc     acc_s        f1
+0    LR  0.821954  0.005439  0.823096
+1   MNB  0.805339  0.004971  0.803482
+2    RF  0.879562  0.003125  0.879327
+3   SVM  0.844516  0.005913  0.845359
+/home/claude/NhapMonHocMay_PhanTichCamXuc_Emoji/src/aggregate_results.py:50: UserWarning: Glyph 128591 (\N{PERSON WITH FOLDED HANDS}) missing from font(s) DejaVu Sans.
+  plt.tight_layout();plt.savefig(FIGURES/'fig_emoji.png',dpi=150);plt.close()
+/home/claude/NhapMonHocMay_PhanTichCamXuc_Emoji/src/aggregate_results.py:50: UserWarning: Glyph 128077 (\N{THUMBS UP SIGN}) missing from font(s) DejaVu Sans.
+  plt.tight_layout();plt.savefig(FIGURES/'fig_emoji.png',dpi=150);plt.close()
+/home/claude/NhapMonHocMay_PhanTichCamXuc_Emoji/src/aggregate_results.py:50: UserWarning: Glyph 128079 (\N{CLAPPING HANDS SIGN}) missing from font(s) DejaVu Sans.
+  plt.tight_layout();plt.savefig(FIGURES/'fig_emoji.png',dpi=150);plt.close()
+     feat model                                   config   acc_m   acc_s    f1_m    f1_s   emo_m   emo_s  noemo_m
+0   tfidf    LR  I+SMOTE: bỏ emoji, có SMOTE (đối chứng)  0.7671  0.0126  0.7118  0.0139  0.6679  0.0373   0.7734
+1   tfidf    LR                 I: bỏ emoji, không SMOTE  0.7758  0.0068  0.6877  0.0093  0.6167  0.0465   0.7859
+2   tfidf    LR         II-: từ điển có sẵn, không SMOTE  0.7807  0.0050  0.6957  0.0055  0.7187  0.0340   0.7846
+3   tfidf    LR               II: từ điển có sẵn + SMOTE  0.7693  0.0116  0.7165  0.0134  0.7361  0.0264   0.7714
+4   tfidf    LR            III-: EMOJI-SENT, không SMOTE  0.7787  0.0045  0.6921  0.0048  0.7103  0.0334   0.7830
+5   tfidf    LR                  III: EMOJI-SENT + SMOTE  0.7685  0.0147  0.7146  0.0163  0.7163  0.0188   0.7719
+6   tfidf   MNB  I+SMOTE: bỏ emoji, có SMOTE (đối chứng)  0.7661  0.0041  0.6975  0.0055  0.6858  0.0451   0.7711
+7   tfidf   MNB                 I: bỏ emoji, không SMOTE  0.6995  0.0008  0.4958  0.0018  0.4990  0.0423   0.7124
+8   tfidf   MNB         II-: từ điển có sẵn, không SMOTE  0.7055  0.0012  0.5111  0.0030  0.6093  0.0429   0.7116
+9   tfidf   MNB               II: từ điển có sẵn + SMOTE  0.7703  0.0064  0.7037  0.0083  0.7303  0.0249   0.7729
+10  tfidf   MNB            III-: EMOJI-SENT, không SMOTE  0.7047  0.0017  0.5084  0.0053  0.5766  0.0620   0.7128
+11  tfidf   MNB                  III: EMOJI-SENT + SMOTE  0.7679  0.0071  0.7009  0.0105  0.7191  0.0136   0.7710
+12  tfidf    RF  I+SMOTE: bỏ emoji, có SMOTE (đối chứng)  0.7568  0.0041  0.6877  0.0015  0.6523  0.0546   0.7635
+13  tfidf    RF                 I: bỏ emoji, không SMOTE  0.7612  0.0056  0.6674  0.0068  0.6151  0.0672   0.7705
+14  tfidf    RF         II-: từ điển có sẵn, không SMOTE  0.7642  0.0047  0.6720  0.0070  0.7045  0.0361   0.7680
+15  tfidf    RF               II: từ điển có sẵn + SMOTE  0.7614  0.0018  0.6947  0.0020  0.7060  0.0287   0.7650
+16  tfidf    RF            III-: EMOJI-SENT, không SMOTE  0.7648  0.0035  0.6731  0.0038  0.6858  0.0552   0.7698
+17  tfidf    RF                  III: EMOJI-SENT + SMOTE  0.7593  0.0044  0.6924  0.0039  0.7060  0.0488   0.7627
+18  tfidf   SVM  I+SMOTE: bỏ emoji, có SMOTE (đối chứng)  0.7587  0.0060  0.6964  0.0064  0.6551  0.0412   0.7653
+19  tfidf   SVM                 I: bỏ emoji, không SMOTE  0.7776  0.0046  0.7041  0.0043  0.6351  0.0420   0.7867
+20  tfidf   SVM         II-: từ điển có sẵn, không SMOTE  0.7816  0.0061  0.7106  0.0057  0.7190  0.0167   0.7856
+21  tfidf   SVM               II: từ điển có sẵn + SMOTE  0.7617  0.0067  0.7011  0.0063  0.7020  0.0111   0.7655
+22  tfidf   SVM            III-: EMOJI-SENT, không SMOTE  0.7813  0.0062  0.7095  0.0050  0.6976  0.0290   0.7867
+23  tfidf   SVM                  III: EMOJI-SENT + SMOTE  0.7628  0.0057  0.7021  0.0047  0.7064  0.0272   0.7664

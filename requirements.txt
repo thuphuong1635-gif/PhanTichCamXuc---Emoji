@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn
+imbalanced-learn
+gensim
+nltk
+emoji
+matplotlib
+seaborn
+joblib
+flask
+# Chỉ cần để chạy BERT (src/bert_finetune.py, cần GPU):
+# torch
+# transformers

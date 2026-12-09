@@ -1,0 +1,28 @@
+Input : I ❤️ flying @VirginAmerica. ☺️👍
+Xử lý : love flying happy good
+Dự đoán: Positive  (P = neg 0.00 | neu 0.00 | pos 1.00)
+
+Input : @united you lost my bag again :( 😡
+Xử lý : lost bag sad angry
+Dự đoán: Negative  (P = neg 0.99 | neu 0.01 | pos 0.01)
+
+Input : Thanks for the quick help with my rebooking 🙏
+Xử lý : thanks quick help rebooking thanks
+Dự đoán: Positive  (P = neg 0.00 | neu 0.02 | pos 0.98)
+
+Input : @AmericanAir flight delayed 3 hours, no update 😒
+Xử lý : flight delayed hour update annoyed
+Dự đoán: Negative  (P = neg 1.00 | neu 0.00 | pos 0.00)
+
+Input : What time does gate B12 open? ✈️
+Xử lý : time gate open airplane
+Dự đoán: Negative  (P = neg 0.44 | neu 0.22 | pos 0.34)
+
+Input : Best crew ever :) 😍 #southwest
+Xử lý : best crew ever happy love southwest
+Dự đoán: Positive  (P = neg 0.00 | neu 0.00 | pos 1.00)
+
+Input : Worst airline ever, never again 👎
+Xử lý : worst airline ever never bad
+Dự đoán: Negative  (P = neg 0.99 | neu 0.00 | pos 0.01)
+

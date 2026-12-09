@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phân tích cảm xúc bình luận có emoji</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Phân tích cảm xúc bình luận có emoji</h1>
+    <nav class="tabs" role="tablist">
+      <button class="tab on" data-tab="predict" role="tab">Dự đoán</button>
+      <button class="tab" data-tab="metrics" role="tab">Kết quả mô hình</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section id="predict" class="pane on">
+  <div class="grid">
+    <form id="form" class="card" autocomplete="off">
+      <h2>Nhập bình luận</h2>
+      <div class="row2">
+        <label>Mô hình
+          <select id="model">{% for k,v in models.items() %}<option value="{{k}}">{{v}}</option>{% endfor %}</select>
+        </label>
+        <label>Cách xử lý emoji
+          <select id="variant">{% for k,v in variants.items() %}<option value="{{k}}" {% if k=='sent' %}selected{% endif %}>{{v}}</option>{% endfor %}</select>
+        </label>
+      </div>
+      <label>Bình luận (tiếng Anh)
+        <textarea id="text" rows="4" placeholder="Great crew and smooth flight 😍👍"></textarea>
+      </label>
+      <div class="emojibar" aria-label="Chèn emoji">
+        {% for e in ['😊','😍','👍','🙏','❤️','😂','😭','😡','😒','👎','✈️'] %}<button type="button" class="emo" data-e="{{e}}">{{e}}</button>{% endfor %}
+      </div>
+      <div class="samples"><span>Mẫu:</span>
+        {% for s in samples %}<button type="button" class="chip" data-s="{{s}}">{{s}}</button>{% endfor %}
+      </div>
+      <button class="go" type="submit">Phân tích cảm xúc</button>
+    </form>
+
+    <div id="out" class="card result empty">
+      <h2>Kết quả</h2>
+      <p class="placeholder">Nhập một bình luận và bấm “Phân tích cảm xúc”.</p>
+    </div>
+  </div>
+</section>
+
+<section id="metrics" class="pane">
+  <div class="card">
+    <h2>Độ chính xác của 12 mô hình</h2>
+    <p class="hint">Bấm một dòng để xem ma trận nhầm lẫn.</p>
+    <div class="tw"><table id="mt"><thead><tr><th>Mô hình</th><th>Cách xử lý emoji</th><th>Accuracy</th><th>Macro-F1</th><th>Acc. tweet có emoji</th></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card" id="cmcard">
+    <h2 id="cmtitle">Ma trận nhầm lẫn</h2>
+    <div id="cm"></div>
+  </div>
+</section>
+</main>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
