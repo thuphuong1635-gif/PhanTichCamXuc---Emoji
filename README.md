@@ -17,7 +17,6 @@ Học phần Nhập môn học máy - Nguyễn Thị Thu Phương (4651130021), 
 5. `python src/train_models.py` (~1 phút) - tạo models/models.joblib cho web
 6. `python webapp/app.py` rồi mở http://127.0.0.1:5000
 7. `python src/demo_predict.py` - dự đoán thử bình luận mới
-8. BERT (cần GPU, chưa chạy trong báo cáo): `python src/bert_finetune.py --variant sent`
 
 ## Chạy web bằng Visual Studio Code
 1. Mở thư mục dự án (File > Open Folder), cài extension Python.
